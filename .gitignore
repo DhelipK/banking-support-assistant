@@ -1,0 +1,35 @@
+# ---- Python / Backend ----
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+.env
+.env.*
+.venv/
+venv/
+pip-wheel-metadata/
+
+# uv build artifacts (if any future use)
+.build/
+
+# ---- Node / Frontend ----
+node_modules/
+.next/
+dist/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# ---- VS Code / IDE ----
+.vscode/
+.idea/
+*.code-workspace
+
+# ---- OS / Misc ----
+.DS_Store
+Thumbs.db
